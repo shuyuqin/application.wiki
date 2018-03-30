@@ -4,8 +4,8 @@ Team member:
                         Willson Wang
                         Shuyu Qin
                         Haoming Xu
-
-What we did: Using the data of people survival or dead from Titanic sank to find the relationship         between peoples’ background (such as age ,gender , ticket class and so on) and his or her survival possibilities.
+milestone1
+What we did: Using the data of people survival or dead from Titanic sank to find the relationship between peoples’ background (such as age ,gender , ticket class and so on) and his or her survival possibilities.
 
 Method: We use peoples’  ticket class, sex, age, number of siblings , number of parents or children and passenger fare through logistic regression and perceptron learning  to get the weight vector , then use cross validation to compare these two method which is better for training the data.
  
@@ -27,3 +27,18 @@ When we change the max iteration to 300000
 logerr =0.2437
 pererr = 0.2423
 
+So the accuracy for the linear classifier is about 0.757, when the iteration get higher, the perceptron learning
+is more precise than logistic learning.
+
+milestone2
+method: We use gaussian process classifier to predict the people's survival probabilities and we have tried two different type kernels to see which one is better.
+
+how to run: we have generate a python program gpc.py. It includes Marten kernel prediction, RBF kernel prediction
+and cross-validation. We mainly use the sklearn.gaussian_process.kernels package to call the gaussian process classifier.
+ 
+When we have run the program, we can see that the accuracy for the Marten kernel is about 0.742, the accuracy for
+the RBF kernel is about 0.815.
+
+
+
+ 
