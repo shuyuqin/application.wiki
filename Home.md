@@ -5,7 +5,7 @@ Team member:
                         Shuyu Qin
                         Haoming Xu
 
-                                              milestone1
+                                           milestone1
 
 What we did: Using the data of people survival or dead from Titanic sank to find the relationship between peoples’ background (such as age ,gender , ticket class and so on) and his or her survival possibilities.
 
