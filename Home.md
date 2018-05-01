@@ -36,12 +36,46 @@ is more precise than logistic learning.
 
 method: We use gaussian process classifier to predict the people's survival probabilities and we have tried two different type kernels to see which one is better.
 
-how to run: we have generate a python program gpc.py. It includes Marten kernel prediction, RBF kernel prediction
+how to run: We have generated a python program gpc.py. It includes Marten kernel prediction, RBF kernel prediction
 and cross-validation. We mainly use the sklearn.gaussian_process.kernels package to call the gaussian process classifier.
  
 When we have run the program, we can see that the accuracy for the Marten kernel is about 0.742, the accuracy for
 the RBF kernel is about 0.815.
 
+                                         milestone3
+
+method: We use dimensionality reduction to predict people's survival or dead. Particularly, we use the PCA method to decrease 6 dimension to 2 dimension. From sklearn.decomposition package we import PCA. Then we import the titanic sank data and training the data using PCA. The code has been supplied in the milestone3 package dimensionality.py.
+
+how to run: We have generated a python program dimensionality.py. In this code, we put the 6 dimension data into 2 dimension. When we run the code, we can visualize the data, from the graph, the mean of data is 0. We still choose 10 fold cross-validation to test the precision of the data. We still use the Marten kernel prediction and RBF kernel prediction for the transformed data.
+
+When we run the code, we can get that for the Marten kernel, the accuracy is about 0.687, the accuracy for the RBF kernel is about 0.696. The accuracy of the RBF kernel is a little higher than the Marten kernel, this is same as the milestone2. Compared with the milestone2, we can find that the accuracy for the data transformed by the dimensionality reduction is little lower than the primary data. We thought that this is caused by the reduction
+of the dimension.                          
+  
+                                        Neural Network
+
+method: We use neural network to train the data, from sklearn.neural_network package import MLPClassifier, then we still use cross-validation to test the accuracy of the neural network. Through the testing, we found that when the number of hidden layer is two, accuracy will be the highest. And when the number of units of each layer is 4, the accuracy will get highest. When the number of hidden layer more than 2 or the number of units more than 4, it will 
+both cause the overfitting. So, finally we choose 4 units of each layer and 2 hidden layers as parameters.   
+
+how to run: We have generated a python program neural network.py, it includes the neural network training and cross-validaton, we just need to run it.
+
+When we run the code ,we can see that the accuracy of neural network is about 0.803. It's higher than the gaussian process, logistic learning and perceptron learning.
+
+
+                                       Efficiency
+
+Based on the running time of different training method, we can get the result that the logistic method is best for the titanic sank data, it takes the shortest running time and the accuracy is acceptable. (higher than marten kernel and dimensional reduction, almost equal to perceptron learning, lower than RBF kernel and neural network). We thought that this might caused by the size of the training data is not big enough. We only need to training for about 700 data points. If the size of data gets larger, maybe the neural network will be the better choice. Because neural network has the highest accuracy among all the methods(almost equal to RBF kernel, but RBF kernel takes much more time than neural network), and the running time of it just little longer than logistic learning.
+
+Running time of each method using 10 folder cross-validation(in seconds):
+logistic learning : 0.1369  
+perceptron learning : 0.2206  
+gaussian process marten kernel : 11.1339  
+gaussian process Rbf kernel : 8.2746  
+dimensionality reduction gaussian process marten kernel : 3.9404
+dimensionality reduction gaussian process Rbf kernel : 1.3050 
+neural network : 0.7887
+
+                 
+  
 
 
  
