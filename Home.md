@@ -75,7 +75,12 @@ dimensionality reduction gaussian process Rbf kernel : 1.3050
 neural network : 0.7887
 
                  
-  
+Milestone #4
+
+When doing machine learning on a typical dataset. We need to analyze the nature of the dataset in order to choose the best model for the training. Alternatively, we might consider using multiple training methods (on part of the dataset if too many data) and figure out which one is the best.
+Generally, if our model is pretty much linear, we can use perceptron for regression and logistic for classification (logistic provides us the bonus of getting probability of classification). When the dataset is small/medium, we might want to use Gaussian Processes to capture the non-linearity natures of the data. We can also do a dimensionality reduction in combination with other methods to take advantage of data compression, de-noising, decorrelation, and visualization. For a larger dataset, we can consider use neuro-network, given time and resources permit. It typically gives us a fairly good prediction although it can be quite hard to interpret meanings of different layers (with graphic data as a gorgeous exception sometimes).
+
+(See part of the data in Milestone #1, #2, #3)  
 
 
  
